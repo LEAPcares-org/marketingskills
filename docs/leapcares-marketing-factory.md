@@ -102,3 +102,12 @@ If any item is unresolved, retain the artifact as **DRAFT / HOLD** and continue 
 ## Evidence packet
 
 Use [templates/leapcares-campaign-run.md](../templates/leapcares-campaign-run.md) for each run. Save the populated private record in the existing Grove owner, not in this public repository when it contains restricted information.
+
+
+## Required donation link and QR code
+
+Every public LEAPcares marketing piece must include both a clearly labeled, clickable donation link and a scannable donation QR code. This applies to newsletters, campaign emails, website posts, social posts, and shareable graphics and videos. If a caption cannot hold a clickable link, use the channel’s supported link placement and tell readers where to tap. Keep the QR code in the asset.
+
+Both must lead to the same approved LEAPcares donation page. Use descriptive link text and accessible QR image text where supported. Before release, click the link and scan the QR from the final email, page, post, or exported asset on a phone. Confirm the destination opens without a sign-in and has working, approved Privacy Policy and Terms links. Do not make a test charge. Record both checks in the existing private campaign record.
+
+This is a release requirement. If either check fails, keep the asset on **DRAFT / HOLD**. Do not omit the donation link or QR code, substitute the general homepage, or route donors to an unapproved checkout.
