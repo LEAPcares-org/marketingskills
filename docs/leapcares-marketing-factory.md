@@ -120,3 +120,12 @@ This is a release requirement. If either check fails, keep the asset on **DRAFT 
 3. Keep the master contact directory separate from the send-ready audience. Maintain a dedicated Consolve subscriber segment based on documented signup or permission appropriate for that campaign, not donor status, prospect status, a prior delivery, or membership in an import batch alone. Record the source and date for permissions in Consolve or the private campaign record.
 4. On send day, refresh and deduplicate the selected segment against current unsubscribe, do-not-contact, complaint, hard-bounce, and other suppression records. Verify the exact final audience count, sender, working reply path, and unsubscribe option. Use the existing draft and verify the provider result before any retry.
 5. Capture only counts and status in the private campaign record: source, already present, new, pending permission, excluded, eligible, scheduled, sent, and delivered. Remove temporary exports from working storage when no longer needed.
+
+## Batch the Consolve newsletter by audience
+
+Use this on demand for each issue. Clara owns the audience check in Consolve and keeps the counts in the existing private campaign record. The master directory is not the send list.
+
+1. Start with documented newsletter email opt-ins for LEAPcares. Then apply current suppressions and deduplicate across the entire issue before grouping. No recorded opt-ins means zero email batches. Share the approved public issue through approved public channels instead; offer a separate, optional signup when approved.
+2. Group eligible contacts into mutually exclusive audiences: childcare providers, community and agency partners, and other subscribers. If someone fits more than one group, assign them once in that order. Preview each group and reconcile the combined unique count to the eligible count. Keep permissions and addresses in Consolve, not GitHub.
+3. Give each group a stable batch ID tied to the issue. Start with one small batch of eligible subscribers. Verify the final recipient count, sender, reply address, unsubscribe link, donation link and QR. Check Consolve’s send receipt and any warnings before moving to the next batch. Pause if results are uncertain or Consolve flags a problem.
+4. Before each later batch, recheck suppressions and remove anyone already queued or sent that issue. Keep statuses separate: held, queued, sent, delivered. If status is uncertain, reconcile the receipt before any retry. Never split a list to bypass provider requirements or limits.
