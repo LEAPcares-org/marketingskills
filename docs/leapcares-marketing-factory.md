@@ -111,3 +111,12 @@ Every public LEAPcares marketing piece must include both a clearly labeled, clic
 Both must lead to the same approved LEAPcares donation page. Use descriptive link text and accessible QR image text where supported. Before release, click the link and scan the QR from the final email, page, post, or exported asset on a phone. Confirm the destination opens without a sign-in and has working, approved Privacy Policy and Terms links. Do not make a test charge. Record both checks in the existing private campaign record.
 
 This is a release requirement. If either check fails, keep the asset on **DRAFT / HOLD**. Do not omit the donation link or QR code, substitute the general homepage, or route donors to an unapproved checkout.
+
+
+## Keep the Consolve email audience ready
+
+1. Keep Consolve as the contact source of truth. At each intake and before every campaign, take a fresh count and check proposed new addresses against both primary and additional email fields across all contacts. Trim spaces, compare case-insensitively, and deduplicate within the new batch. Keep counts and exceptions in the private campaign record; never put addresses or exports in GitHub.
+2. Use create-only import for genuinely new, permission-verified contacts. Keep existing records, contact preferences, and tags intact. Do not use a different entry method to bypass a required consent attestation. Do not add people to workflows or send messages as part of import. Leave unverified addresses pending rather than marking them subscribed.
+3. Keep the master contact directory separate from the send-ready audience. Maintain a dedicated Consolve subscriber segment based on documented signup or permission appropriate for that campaign, not donor status, prospect status, a prior delivery, or membership in an import batch alone. Record the source and date for permissions in Consolve or the private campaign record.
+4. On send day, refresh and deduplicate the selected segment against current unsubscribe, do-not-contact, complaint, hard-bounce, and other suppression records. Verify the exact final audience count, sender, working reply path, and unsubscribe option. Use the existing draft and verify the provider result before any retry.
+5. Capture only counts and status in the private campaign record: source, already present, new, pending permission, excluded, eligible, scheduled, sent, and delivered. Remove temporary exports from working storage when no longer needed.
